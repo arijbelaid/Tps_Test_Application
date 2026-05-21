@@ -1,0 +1,17 @@
+{
+  "name": "express-user-api",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node server.js",
+    "test": "mocha"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "mocha": "^10.2.0",
+    "chai": "^4.3.7",
+    "supertest": "^6.3.3",
+    "sinon": "^15.0.4"
+  }
+}
